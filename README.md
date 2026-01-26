@@ -1,5 +1,7 @@
 # Localiz.ai 
 
+## Projeto ainda em desenvolvimento, sucetivel a mudanças de arquitetura e funcionalidades.
+
 > **Navegação Inteligente Assistida por IA**  
 > Encontre pontos de interesse ao longo da sua rota usando comandos de linguagem natural.
 
