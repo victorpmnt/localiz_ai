@@ -47,3 +47,10 @@ app.*.map.json
 # Environment files
 .env
 .env.*
+
+# Firebase related
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+**/google-services.json
+**/GoogleService-Info.plist
